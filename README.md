@@ -1,6 +1,6 @@
 <a href="https://netic.site"><img src="art/banner.gif" width="100%" align="top" alt="hey, i'm aarav. things for the terminal, way too late at night. a pixel mumbai at sunset with luffy on a rooftop and a ferrari going past" /></a><a href="https://netic.site"><img src="art/portfolio.png" width="33.33%" align="top" alt="portfolio" /></a><a href="https://netic.site/site-v4/"><img src="art/ten.png" width="33.33%" align="top" alt="ten websites" /></a><a href="https://instagram.com/neticyt3"><img src="art/instagram.png" width="33.33%" align="top" alt="instagram" /></a>
 
-i got into software because i wanted to automate things, and then never stopped. mostly rust, mostly for the terminal.
+i got into software because of my dads bussiness, and then felt like a god and never wanted to stop
 
 - [janem](https://github.com/NeticYTOF/janem): discord in a terminal. everything that moves in there is drawn with text characters.
 - [orry](https://github.com/NeticYTOF/orry): a slack bot that answers from the docs, or says nothing. built with [jeremy341](https://github.com/jeremy341).
